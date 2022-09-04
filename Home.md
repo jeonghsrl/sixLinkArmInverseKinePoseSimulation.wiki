@@ -18,5 +18,6 @@ Invesrs kinamatic pose simulation fora   6-dof (6R) manipulator with matlab.
 2. 実行する
 (sixLinkModelAnalysis_linkParaFixed.mlxは、liveediterファイルである）
 
+### 出力画像
 ![l2_130_13_180_l6_150](https://user-images.githubusercontent.com/39871726/188301450-650db4d2-bd11-43b7-9b7a-993c1c621b1c.jpg)
 
