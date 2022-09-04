@@ -6,6 +6,13 @@ Invesrs kinamatic pose simulation fora   6-dof (6R) manipulator with matlab.
 * 手先のポーズを与えて逆運動学solverで各関節角を求めて描画。
 * プログラムは、6自由度の塗装ロボットアームのプログラムをベースとしている。
 
+### ファイル構成
+* armSTL  :  リンクのstlファイル格納
+* func_pillarModelPoints.m : 鉄柱上の関心ポイントのポーズを読み取る
+* func_sixLinkCollisionModel.m : 6自由度アームのモデル生成
+* sixLinkModelAnalysis_linkParaFixed.mlx : mainファイル(live editor)
+* sixLinkModelAnalysis_linkParaFixedm.m  : mainファイルのmfile version
+
 ### 使い方
 1.  sixLinkModelAnalysis_linkParaFixedm.mをmatlabで開く
 2. 実行する
